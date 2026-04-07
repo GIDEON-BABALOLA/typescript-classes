@@ -80,13 +80,13 @@ class Peeps {
     public id: number
     constructor(public name: string){
         this.name = name
-        this.id = ++Peeps.count
+        this.id = ++Peeps.count // For every new time this class is been initiated, it will be one plus the old value
     }
 }
 const John = new Peeps("John")
 const Steve = new Peeps("Steve")
 const Amy = new Peeps("Amy")
-console.log(Steve.id)
+console.log(Amy.id)
 console.log(Peeps.count) // I can access count from Peeps directly because it is static
 
 class Bands {
